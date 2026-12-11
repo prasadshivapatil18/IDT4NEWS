@@ -1,0 +1,78 @@
+/* NewsSphere Custom Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.ns-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+}
+
+.ns-brand {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.ns-subtitle {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.ns-card {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 14px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.ns-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.ns-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background-color: #dbeafe;
+    color: #1e40af;
+    margin-right: 0.4rem;
+}
+
+.ns-score-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.ns-meta {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-top: 0.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.ns-kpi {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+}
